@@ -8,8 +8,8 @@
 # version/sha256 are placeholders. A real value never lives in this file:
 # release.sh knows them only after it has built and hashed the DMG.
 cask "dbclient" do
-  version "0.4.7"
-  sha256 "65dac361bf8095bf0c4ae6303fc46fec3843997a53c4df6fb26a9302daf7ef9b"
+  version "0.4.8"
+  sha256 "466ece7af52635e6c84d2612930b1166d249114960fe620d59323b7cb242a5f0"
 
   url "https://github.com/az-code-lab/dbclient-releases/releases/download/v#{version}/DBClient.dmg"
   name "DBClient"
