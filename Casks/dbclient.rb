@@ -8,8 +8,8 @@
 # version/sha256 are placeholders. A real value never lives in this file:
 # release.sh knows them only after it has built and hashed the DMG.
 cask "dbclient" do
-  version "0.5.8"
-  sha256 "9eaa406c692554b04d8af2b5126b5c95e1ab9642790100795336cb8787020795"
+  version "0.5.9"
+  sha256 "2148867b8422888cc9d5164f625372360994ef2ee554d56aeb0a534e53ea0535"
 
   url "https://github.com/az-code-lab/dbclient-releases/releases/download/v#{version}/DBClient.dmg"
   name "DBClient"
@@ -27,6 +27,12 @@ cask "dbclient" do
   depends_on arch: :arm64
 
   app "DBClient.app"
+
+  # `dbclient abc.sqlite`, `dbclient postgresql://…` in the Terminal: the
+  # script inside the app, linked into Homebrew's bin. Dropbear's SSH client
+  # is a `dbclient` too; on a Mac that has that formula Homebrew keeps its
+  # link, says so, and installs the app all the same.
+  binary "#{appdir}/DBClient.app/Contents/Resources/dbclient"
 
   # Quit the running app before an upgrade replaces its bundle. Homebrew
   # reopens the apps it quit once the new version is in place, so what runs
