@@ -1,6 +1,6 @@
 cask "ampere" do
-  version "0.0.73"
-  sha256 "65bcc416c5eea427d6f3eb514020db701431103be83bc562d14bff851bc9d293"
+  version "0.0.74"
+  sha256 "e40d5898809070755ad3092ac1089744a76fd65109555ef5940488bdea84a007"
 
   url "https://github.com/az-code-lab/ampere/releases/download/v#{version}/Ampere.dmg"
   name "Ampere"
